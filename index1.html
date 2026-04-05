@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyzagül Taşkın - 2026 Portfolio</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Aurora Background Effect -->
+    <div class="aurora-container">
+        <div class="aurora aurora-1"></div>
+        <div class="aurora aurora-2"></div>
+        <div class="aurora aurora-3"></div>
+    </div>
+
+    <!-- Floating Dock Navigation -->
+    <nav>
+        <button class="nav-btn active" data-target="home">Ana Sayfa</button>
+        <button class="nav-btn" data-target="about">Hakkında</button>
+        <button class="nav-btn" data-target="projects">Projeler</button>
+        <button class="nav-btn" data-target="contact">İletişim</button>
+    </nav>
+
+    <div class="container">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="bento-hero">
+                <div class="glass-card hero-text">
+                    <h1>Merhaba,<br>Ben Beyzagül Taşkın</h1>
+                    <p>Fikirleri modern, estetik ve işlevsel dijital deneyimlere dönüştürüyorum. 2026'nın tasarım ruhunu
+                        yansıtan portfolyoma hoş geldiniz.</p>
+                </div>
+                <div class="glass-card hero-profile">
+                    <img src="foto.jpg" alt="Beyzagül Taşkın" loading="lazy"
+                        onerror="this.src='https://via.placeholder.com/200'">
+                    <h2>Tasarımcı & Geliştirici</h2>
+                </div>
+            </div>
+
+            <div class="bento-grid">
+                <div class="glass-card">
+                    <h3>Vizyonum</h3>
+                    <p style="margin-top: 10px; color: var(--text-secondary);">Geleceğin arayüzlerini şimdiden inşa
+                        etmek, kullanıcı deneyimini kusursuzlaştırmak.</p>
+                </div>
+                <div class="glass-card span-2">
+                    <h3>Öne Çıkan Yetenekler</h3>
+                    <div style="display: flex; gap: 10px; margin-top: 15px; flex-wrap: wrap;">
+                        <span style="padding: 8px 16px; background: rgba(255,255,255,0.05); border-radius: 8px;">UI/UX
+                            Tasarımı</span>
+                        <span style="padding: 8px 16px; background: rgba(255,255,255,0.05); border-radius: 8px;">Modern
+                            Frontend</span>
+                        <span
+                            style="padding: 8px 16px; background: rgba(255,255,255,0.05); border-radius: 8px;">Prototipleme</span>
+                        <span style="padding: 8px 16px; background: rgba(255,255,255,0.05); border-radius: 8px;">Marka
+                            Kimliği</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title">Hakkımda Keşfedin</h2>
+            <div class="bento-grid">
+                <div class="glass-card span-2">
+                    <h3>Kreatif Sürecim</h3>
+                    <p style="margin-top: 15px; color: var(--text-secondary);">
+                        Merhaba! Yaratıcı projeler geliştirmek ve dijital dünyada yeni izler bırakmak en büyük tutkum.
+                        Her projemde bir hikaye anlatmaya ve estetik ile fonksiyonu birleştirmeye çalışıyorum.<br><br>
+                        Tasarımı bir problem çözme aracı olarak görüyor, her detayın bütüne hizmet ettiğine inanıyorum.
+                        Sürekli öğrenme ve yenilikçi teknolojilere adaptasyon benim için vazgeçilmez.
+                    </p>
+                </div>
+                <div class="glass-card">
+                    <h3>Hobiler & İlgi Alanları</h3>
+                    <ul style="margin-top: 15px; list-style: none; color: var(--text-secondary); line-height: 2;">
+                        <li>🎨 Dijital İllüstrasyon</li>
+                        <li>💻 Gelecek Teknolojileri</li>
+                        <li>📸 Minimalist Fotoğrafçılık</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title">Seçilmiş Çalışmalarım</h2>
+            <div class="projects-grid">
+                <div class="project-item" data-src="sole marka.jpg">
+                    <img src="sole marka.jpg" alt="Sole Marka" loading="lazy">
+                    <div class="project-info">
+                        <h3>Sole Marka Kimliği</h3>
+                    </div>
+                </div>
+                <div class="project-item" data-src="kapak.jpg">
+                    <img src="kapak.jpg" alt="Kapak Tasarımı" loading="lazy">
+                    <div class="project-info">
+                        <h3>Kapak Tasarımı V1</h3>
+                    </div>
+                </div>
+                <div class="project-item" data-src="dergikapak.png">
+                    <img src="dergikapak.png" alt="Dergi Kapak" loading="lazy">
+                    <div class="project-info">
+                        <h3>Dergi Editöryal Tasarım</h3>
+                    </div>
+                </div>
+                <div class="project-item" data-src="logo3.jpeg">
+                    <img src="logo3.jpeg" alt="Logo Tasarım" loading="lazy">
+                    <div class="project-info">
+                        <h3>Minimal Logo Konsept</h3>
+                    </div>
+                </div>
+                <div class="project-item" data-src="monogram.png">
+                    <img src="monogram.png" alt="Monogram" loading="lazy">
+                    <div class="project-info">
+                        <h3>Monogram Logo Serisi</h3>
+                    </div>
+                </div>
+                <div class="project-item" data-src="oyunarayuz.png">
+                    <img src="oyunarayuz.png" alt="Oyun Arayüz" loading="lazy">
+                    <div class="project-info">
+                        <h3>Mobil Oyun UI</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title">Bağlantıya Geçelim</h2>
+            <div class="bento-grid">
+                <div class="glass-card span-3" style="text-align: center; margin-bottom: 24px;">
+                    <h3>Geleceği Birlikte Tasarlayalım</h3>
+                    <p style="margin-top:10px; color: var(--text-secondary);">Yeni fırsatlar, freelance işler veya
+                        sadece bir kahve içip sohbet etmek için bana ulaşabilirsiniz.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="contact-item">
+                        <span>📧 Email:</span> beyzagultaskin@gmail.com
+                    </div>
+                </div>
+                <div class="glass-card">
+                    <div class="contact-item">
+                        <span>📱 Telefon:</span> 0545 630 4569
+                    </div>
+                </div>
+                <div class="glass-card">
+                    <div class="contact-item">
+                        <span>💼 LinkedIn:</span> /in/beyzagul-taskin
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Lightbox Modal for Images -->
+    <div class="modal" id="imageModal">
+        <button class="close-modal">&times;</button>
+        <img id="modalImage" src="" alt="Proje Büyütülmüş">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
